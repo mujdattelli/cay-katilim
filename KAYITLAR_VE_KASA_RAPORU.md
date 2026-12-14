@@ -1,7 +1,7 @@
 # ☕ 2026-2027 Eğitim-Öğretim Yılı Çay Ocağı Tam Kayıt ve Kasa Raporu
 
 > [!IMPORTANT]
-> **Son Güncelleme ve Kilitleme Tarihi:** `20.11.2026` (`2026.11.20_LOCKED_v22`)  
+> **Son Güncelleme ve Kilitleme Tarihi:** `14.12.2026` (`2026.12.14_LOCKED_v23`)  
 > **Sorumlu:** Müjdat TELLİ (`TR830001200986200001021145` — Halkbank *Okul Çay P*)  
 > **Ücret Tarifesi:** Yıllık **1.800 ₺** (*1. Dönem: 900 ₺* + *2. Dönem: 900 ₺*)
 
@@ -11,14 +11,15 @@
 
 | Kalem | Kişi / Adet | Tutar / Detay |
 |---|---|---|
-| **🏦 Bankadan Gelen (EFT / Havale)** | 22 Kişi *(25 banka işlemi)* | **14.700 ₺** |
-| **💵 Elden Alınan (Nakit)** | 7 Kişi *(Serhat Arslan 1.000 ₺ + Müjdat Telli 900 ₺ + Miray Tekay 800 ₺ + Derya Yıldız 500 ₺ + Devrim Yıldız 500 ₺ + Zehra Genç 300 ₺ + Nagihan Koç Çavur 200 ₺)* | **4.200 ₺** |
-| **📊 Toplam Toplanan Gelir** | **26 Ödeme Yapan Kişi** | **18.900 ₺** |
-| **🧾 Toplam Harcama / Fatura Gideri** | **9 Kayıt** *(37 Çay, 5 Şeker, 12 Bardak)* | **12.170,37 ₺** |
-| **✅ NET KASA BAKİYESİ** | *Gelir (18.900 ₺) − Gider (12.170,37 ₺)* | **6.729,63 ₺** |
-| **☕ Katılıyor** | **27 Kişi** | 26 ödeme yapan + 1 henüz ödeme görünmeyen *(Şahin Karakaş)* |
-| **❌ Katılmıyor** | **14 Kişi** | Tamamı form/mesaj ile doğrulandı |
-| **⏳ Yanıt Bekliyor** | **17 Kişi** | Form doldurmayan ve ödeme yapmayanlar |
+| **🏦 Bankadan Gelen (EFT / Havale)** | 24 Kişi | **17.200 ₺** |
+| **💵 Elden Alınan (Nakit)** | 8 Kişi *(Serhat Arslan 1.000 ₺ + Müjdat Telli 900 ₺ + Miray Tekay 800 ₺ + Zehra Genç 600 ₺ + Derya Yıldız 500 ₺ + Devrim Yıldız 500 ₺ + Elif Cansu Keskin 300 ₺ + Nagihan Koç Çavur 200 ₺)* | **4.800 ₺** |
+| **📊 Toplam Toplanan Gelir** | **27 Ödeme Yapan Kişi** | **22.000 ₺** |
+| **🧾 Toplam Harcama / Fatura Gideri** | **13 Kayıt** *(44 Çay, 24 Şeker, 12 Bardak)* | **15.800,37 ₺** |
+| **✅ NET KASA BAKİYESİ** | *Gelir (22.000 ₺) − Gider (15.800,37 ₺)* | **6.199,63 ₺** |
+| **🔄 Devreden Bakiye** | Geçen dönemden devir | **680 ₺** |
+| **☕ Katılıyor** | **30 Kişi** | 27 ödeme yapan + 3 henüz ödeme görünmeyen *(Durmuş Kızılkaya, Haldun Yıldız, Şahin Orhan)* |
+| **❌ Katılmıyor** | **17 Kişi** | Tamamı form/mesaj ile doğrulandı |
+| **⏳ Yanıt Bekliyor** | **11 Kişi** | Form doldurmayan ve ödeme yapmayanlar |
 | **👥 Toplam Aktif Öğretmen / Personel** | **58 Kişi** | *Handan Yasa (emekli), Birgül Coşkun ve Birol Ateş listeden çıkarıldı* |
 
 ---
@@ -85,22 +86,23 @@
 
 ---
 
-## 3. 💵 Elden (Nakit) Alınan Ödemeler (4.200 ₺)
+## 3. 💵 Elden (Nakit) Alınan Ödemeler (4.800 ₺)
 
 | # | Öğretmen | Branş | Elden Alınan | Banka EFT | Kişi Toplamı | Açıklama |
 |---|---|---|---|---|---|---|
 | 1 | **SERHAT ARSLAN** | Bilişim Teknolojileri | **1.000 ₺** | 0 ₺ | **1.000 ₺** | 1. Dönem 900 ₺ tam + 2. Dönem 100 ₺ (Elden) |
 | 2 | **MÜJDAT TELLİ** | Bilişim Teknolojileri | **900 ₺** | 0 ₺ | **900 ₺** | Çay Ocağı Sorumlusu — 1. Dönem Tam (Elden) |
 | 3 | **MİRAY TEKAY** | Türk Dili ve Edebiyatı | **800 ₺** | 0 ₺ | **800 ₺** | `600 ₺` + `200 ₺` elden (1. Dönem için 100 ₺ kalan) |
-| 4 | **DERYA YILDIZ** | Fizik | **500 ₺** | 300 ₺ | **800 ₺** | `300 ₺` Banka EFT + `500 ₺` elden (1. Dönem için 100 ₺ kalan) |
-| 5 | **DEVRİM YILDIZ** | Felsefe | **500 ₺** | 300 ₺ | **800 ₺** | `300 ₺` Banka EFT + `500 ₺` elden (1. Dönem için 100 ₺ kalan) |
-| 6 | **ZEHRA GENÇ** | Matematik | **300 ₺** | 600 ₺ | **900 ₺** | `600 ₺` Banka EFT + `300 ₺` elden tamamlama (1. Dönem Tam) |
-| 7 | **NAGİHAN KOÇ ÇAVUR** | Coğrafya | **200 ₺** | 0 ₺ | **200 ₺** | 200 ₺ elden (1. Dönem için 700 ₺ kalan) |
-| **TOPLAM** | **7 Kişi** | — | **4.200 ₺** | — | — | — |
+| 4 | **ZEHRA GENÇ** | Matematik | **600 ₺** | 600 ₺ | **1.200 ₺** | `600 ₺` Banka EFT + `600 ₺` elden (1. Dönem Tam + 2. Dönem 300 ₺) |
+| 5 | **DERYA YILDIZ** | Fizik | **500 ₺** | 300 ₺ | **800 ₺** | `300 ₺` Banka EFT + `500 ₺` elden (1. Dönem için 100 ₺ kalan) |
+| 6 | **DEVRİM YILDIZ** | Felsefe | **500 ₺** | 300 ₺ | **800 ₺** | `300 ₺` Banka EFT + `500 ₺` elden (1. Dönem için 100 ₺ kalan) |
+| 7 | **ELİF CANSU KESKİN** | Kimya / Kimya Teknolojisi | **300 ₺** | 600 ₺ | **900 ₺** | `600 ₺` Banka EFT + `300 ₺` elden (1. Dönem Tam) |
+| 8 | **NAGİHAN KOÇ ÇAVUR** | Coğrafya | **200 ₺** | 300 ₺ | **500 ₺** | `300 ₺` Banka EFT + `200 ₺` elden (1. Dönem için 400 ₺ kalan) |
+| **TOPLAM** | **8 Kişi** | — | **4.800 ₺** | — | — | — |
 
 ---
 
-## 4. 🧾 Harcama ve Fatura Kayıtları (Toplam Gider: 12.170,37 ₺)
+## 4. 🧾 Harcama ve Fatura Kayıtları (Toplam Gider: 15.800,37 ₺)
 
 | # | Tarih | Açıklama | Çay | Şeker | Bardak | Tutar |
 |---|---|---|---|---|---|---|
@@ -113,7 +115,11 @@
 | 7 | `06.11.2026` | Trendyol Alımı (2 Adet 3'lü Paket - Müjdat Telli) | 6 Çay | — | — | **1.962,58 ₺** |
 | 8 | `20.11.2026` | A101 Market Alımı (Müjdat Telli) | 3 Çay | — | — | **1.047 ₺** |
 | 9 | `20.11.2026` | A101 Market Alımı (Müjdat Telli) | 6 Çay | — | — | **2.100 ₺** |
-| **TOPLAM** | — | **9 Fatura / Alım Kaydı** | **37 Paket** | **5 Paket** | **12 Adet** | **12.170,37 ₺** |
+| 10 | `30.10.2026` | Şok | 7 Çay | — | — | **2.520 ₺** |
+| 11 | `30.10.2026` | Şok | — | 8 Şeker | — | **450 ₺** |
+| 12 | `20.11.2026` | Şok | — | 6 Şeker | — | **360 ₺** |
+| 13 | `14.12.2026` | Migros | — | 5 Şeker | — | **300 ₺** |
+| **TOPLAM** | — | **13 Fatura / Alım Kaydı** | **44 Paket** | **24 Paket** | **12 Adet** | **15.800,37 ₺** |
 
 ---
 
@@ -133,16 +139,16 @@
 | 10 | **DERYA YILDIZ** | Fizik | ☕ Katılıyor | 300 ₺ | 500 ₺ | **800 ₺** | 100 ₺ | 1.000 ₺ | 800 TL ödendi (300 TL Banka + 500 TL Elden | 1. Dönem 900 TL için +100 TL kalan) |
 | 11 | **DEVRİM YILDIZ** | Felsefe | ☕ Katılıyor | 300 ₺ | 500 ₺ | **800 ₺** | 100 ₺ | 1.000 ₺ | 800 TL ödendi (300 TL Banka + 500 TL Elden | 1. Dönem 900 TL için +100 TL kalan) |
 | 12 | **DİĞDEM ACAR** | Biyoloji | ❌ Katılmıyor | — | — | 0 ₺ | — | — | Formdan bildirildi: Katılmıyor (15.09.2026) |
-| 13 | **DURMUŞ KIZILKAYA** | Bilişim Teknolojileri | ⏳ Bekliyor | — | — | 0 ₺ | — | — |  |
-| 14 | **EBRU ELMAS** | İngilizce | ⏳ Bekliyor | — | — | 0 ₺ | — | — | Haldun Hoca'ya verecek |
+| 13 | **DURMUŞ KIZILKAYA** | Bilişim Teknolojileri | ☕ Katılıyor | — | — | 0 ₺ | 900 ₺ | 1.800 ₺ | Formdan katıldı |
+| 14 | **EBRU ELMAS** | İngilizce | ❌ Katılmıyor | — | — | 0 ₺ | — | — | Haldun Hoca'ya verecek |
 | 15 | **EBRU KÜÇÜKALİ TURGUT** | Türk Dili ve Edebiyatı | ☕ Katılıyor | 600 ₺ | — | **600 ₺** | 300 ₺ | 1.200 ₺ | 600 TL ödendi (1. Dönem 900 TL için +300 TL kalan) |
 | 16 | **EDİP TAŞDEMİR** | Beden Eğitimi | ⏳ Bekliyor | — | — | 0 ₺ | — | — |  |
-| 17 | **ERDİNÇ SİTRAVA** | Türk Dili ve Edebiyatı | ☕ Katılıyor | 300 ₺ | — | **300 ₺** | 600 ₺ | 1.500 ₺ | 300 TL ödendi (1. Dönem 900 TL için +600 TL kalan) |
+| 17 | **ERDİNÇ SİTRAVA** | Türk Dili ve Edebiyatı | ☕ Katılıyor | 900 ₺ | — | **900 ₺** | 0 ₺ | 900 ₺ | 900 TL ödendi (1. Dönem Tam - Banka) |
 | 18 | **FATMA NUR SIVAR** | Rehberlik | ❌ Katılmıyor | — | — | 0 ₺ | — | — | Formdan bildirildi: Katılmıyor (15.09.2026) |
 | 19 | **FEYZULLAH KÖKER** | Grafik ve Fotoğraf / Grafik | ❌ Katılmıyor | — | — | 0 ₺ | — | — | Formdan bildirildi: Katılmıyor |
 | 20 | **GÖKÇE ŞEN** | Özel Eğitim | ☕ Katılıyor | 300 ₺ | — | **300 ₺** | 600 ₺ | 1.500 ₺ | 300 TL ödendi (1. Dönem 900 TL için +600 TL kalan) |
 | 21 | **GÖKHAN GÜREL** | Bilişim Teknolojileri | ❌ Katılmıyor | — | — | 0 ₺ | — | — | Formdan bildirildi: Katılmıyor (15.09.2026) |
-| 22 | **HALDUN YILDIZ** | Tarih | ⏳ Bekliyor | — | — | 0 ₺ | — | — | Dışarı tüp alıyor |
+| 22 | **HALDUN YILDIZ** | Tarih | ☕ Katılıyor | — | — | 0 ₺ | 900 ₺ | 1.800 ₺ | Dışarı tüp alıyor |
 | 23 | **HATİCE AĞAN** | Kimya / Kimya Teknolojisi | ⏳ Bekliyor | — | — | 0 ₺ | — | — |  |
 | 24 | **ZEYNEP AYNAS** | TARİH | ☕ Katılıyor | 1.200 ₺ | — | **1.200 ₺** | 0 ₺ | 600 ₺ | 1.200 TL ödendi (Banka: 29-09-2026 Havale - Zeynep Mila Aynas) |
 | 25 | **İBRAHİM CALAYIR** | Bilişim Teknolojileri | ⏳ Bekliyor | — | — | 0 ₺ | — | — |  |
@@ -158,28 +164,28 @@
 | 35 | **MURAT KANTARCI** | Bilişim Teknolojileri | ☕ Katılıyor | 600 ₺ | — | **600 ₺** | 300 ₺ | 1.200 ₺ | 600 TL ödendi (1. Dönem 900 TL için +300 TL kalan) |
 | 36 | **MÜJDAT TELLİ** | Bilişim Teknolojileri | ☕ Katılıyor | — | 900 ₺ | **900 ₺** | 0 ₺ | 900 ₺ | Çay Ocağı Sorumlusu | 900 TL ödendi (1. Dönem Tam - Elden) |
 | 37 | **MÜNEVVER ÜNAL ÖTÜKEN** | Coğrafya | ⏳ Bekliyor | — | — | 0 ₺ | — | — |  |
-| 38 | **NAGİHAN KOÇ ÇAVUR** | Coğrafya | ☕ Katılıyor | — | 200 ₺ | **200 ₺** | 700 ₺ | 1.600 ₺ | 200 TL ödendi (Elden | 1. Dönem 900 TL için +700 TL kalan) |
+| 38 | **NAGİHAN KOÇ ÇAVUR** | Coğrafya | ☕ Katılıyor | 300 ₺ | 200 ₺ | **500 ₺** | 400 ₺ | 1.300 ₺ | 500 TL ödendi (300 TL Banka + 200 TL Elden | 1. Dönem 900 TL için +400 TL kalan) |
 | 39 | **NURHAN CAN** | Türk Dili ve Edebiyatı | ❌ Katılmıyor | — | — | 0 ₺ | — | — | Formdan bildirildi: Katılmıyor (08.09.2026) |
 | 40 | **RABİA SULTAN ÇELİK** | Matematik | ☕ Katılıyor | 900 ₺ | — | **900 ₺** | 0 ₺ | 900 ₺ | 900 TL ödendi (1. Dönem Tam - 300 TL 08-09 + 600 TL 03-11) |
 | 41 | **SERAP KAR ATASEVEN** | Türk Dili ve Edebiyatı | ☕ Katılıyor | 600 ₺ | — | **600 ₺** | 300 ₺ | 1.200 ₺ | 600 TL ödendi (1. Dönem 900 TL için +300 TL kalan) |
 | 42 | **SERDAR ÇIRPAN** | Bilişim Teknolojileri | ❌ Katılmıyor | — | — | 0 ₺ | — | — | Odada çay yapıyorum hocam, sizleri de beklerim :) |
 | 43 | **SERHAT ARSLAN** | Bilişim Teknolojileri | ☕ Katılıyor | — | 1.000 ₺ | **1.000 ₺** | 0 ₺ | 800 ₺ | 1.000 TL ödendi (Elden | 1. Dönem 900 TL tam + 2. Dönem 100 TL) |
 | 44 | **SEVİLAY ARSLAN** | Rehberlik | ⏳ Bekliyor | — | — | 0 ₺ | — | — |  |
-| 45 | **SEVİLAY DEVECİ** | Elektrik-Elektronik Teknolojisi / Elektronik | ⏳ Bekliyor | — | — | 0 ₺ | — | — |  |
+| 45 | **SEVİLAY DEVECİ** | Elektrik-Elektronik Teknolojisi / Elektronik | ❌ Katılmıyor | — | — | 0 ₺ | — | — | Formdan bildirildi: Katılmıyor |
 | 46 | **SİNAN RENÇBEROĞLU** | Bilişim Teknolojileri | ☕ Katılıyor | 600 ₺ | — | **600 ₺** | 300 ₺ | 1.200 ₺ | 600 TL ödendi (1. Dönem 900 TL için +300 TL kalan) |
 | 47 | **SİNAN CAN YÜCEL** | İngilizce | ☕ Katılıyor | 1.800 ₺ | — | **1.800 ₺** | 0 ₺ | 0 ₺ | 1.800 TL ödendi (Tüm Yıl Tam - 1.200 TL 10-09 + 600 TL 03-11 fark) |
-| 48 | **SONER TAŞ** | Elektrik-Elektronik Teknolojisi / Elektronik | ⏳ Bekliyor | — | — | 0 ₺ | — | — |  |
-| 49 | **ŞAHİN KARAKAŞ** | Bilişim Teknolojileri | ☕ Katılıyor | — | — | 0 ₺ | 900 ₺ | 1.800 ₺ | Onaylandı: Katılıyor |
-| 50 | **ŞAHİN ORHAN** | Bilişim Teknolojileri | ⏳ Bekliyor | — | — | 0 ₺ | — | — |  |
+| 48 | **SONER TAŞ** | Elektrik-Elektronik Teknolojisi / Elektronik | ❌ Katılmıyor | — | — | 0 ₺ | — | — | Formdan bildirildi: Katılmıyor |
+| 49 | **ŞAHİN KARAKAŞ** | Bilişim Teknolojileri | ☕ Katılıyor | 1.000 ₺ | — | **1.000 ₺** | 0 ₺ | 800 ₺ | 1.000 TL ödendi (Banka | 1. Dönem 900 TL tam + 2. Dönem 100 TL) |
+| 50 | **ŞAHİN ORHAN** | Bilişim Teknolojileri | ☕ Katılıyor | — | — | 0 ₺ | 900 ₺ | 1.800 ₺ | Formdan katıldı |
 | 51 | **UĞUR YUSUF SEZER** | Matematik | ❌ Katılmıyor | — | — | 0 ₺ | — | — | Çay tüketmiyorum. Teşekkürler. |
-| 52 | **ZEHRA GENÇ** | Matematik | ☕ Katılıyor | 600 ₺ | 300 ₺ | **900 ₺** | 0 ₺ | 900 ₺ | 900 TL ödendi (1. Dönem Tam - 600 TL Banka + 300 TL Elden) |
+| 52 | **ZEHRA GENÇ** | Matematik | ☕ Katılıyor | 600 ₺ | 600 ₺ | **1.200 ₺** | 0 ₺ | 600 ₺ | 1.200 TL ödendi (600 TL Banka + 600 TL Elden | 1. Dönem 900 TL tam + 2. Dönem 300 TL) |
 | 53 | **ZEYNEP ÇIBIK** | İngilizce | ⏳ Bekliyor | — | — | 0 ₺ | — | — |  |
 | 54 | **SEMA KANDEMİR** | Grafik ve Fotoğraf | ☕ Katılıyor | 900 ₺ | — | **900 ₺** | 0 ₺ | 900 ₺ | 900 TL ödendi (1. Dönem Tam - 300 TL 08-09 + 600 TL 03-11) |
-| 55 | **ZEYNEP BOZDEMİR** | Okul Aile Birliği | ☕ Katılıyor | 600 ₺ | — | **600 ₺** | 300 ₺ | 1.200 ₺ | 600 TL ödendi (1. Dönem 900 TL için +300 TL kalan) |
-| 56 | **DEMET TÜRKMEN** | Okul Aile Birliği | ☕ Katılıyor | 600 ₺ | — | **600 ₺** | 300 ₺ | 1.200 ₺ | 600 TL Zeynep Bozdemir tarafından ödendi (1. Dönem için +300 TL kalan) |
-| 57 | **ELİF CANSU KESKİN** | Kimya / Kimya Teknolojisi | ☕ Katılıyor | 600 ₺ | — | **600 ₺** | 300 ₺ | 1.200 ₺ | 600 TL ödendi (1. Dönem 900 TL için +300 TL kalan) |
+| 55 | **ZEYNEP BOZDEMİR** | Okul Aile Birliği | ☕ Katılıyor | 900 ₺ | — | **900 ₺** | 0 ₺ | 900 ₺ | 900 TL ödendi (1. Dönem Tam - Banka) |
+| 56 | **DEMET TÜRKMEN** | Okul Aile Birliği | ☕ Katılıyor | 900 ₺ | — | **900 ₺** | 0 ₺ | 900 ₺ | 900 TL ödendi (1. Dönem Tam - Banka) |
+| 57 | **ELİF CANSU KESKİN** | Kimya / Kimya Teknolojisi | ☕ Katılıyor | 600 ₺ | 300 ₺ | **900 ₺** | 0 ₺ | 900 ₺ | 900 TL ödendi (1. Dönem Tam - 600 TL Banka + 300 TL Elden) |
 | 58 | **ŞULE ERGUVAN** | Öğretmen | ☕ Katılıyor | 1.200 ₺ | — | **1.200 ₺** | 0 ₺ | 600 ₺ | 1.200 TL ödendi (Banka: 17-09-2026 - 1. Dönem 900 TL + 2. Dönem 300 TL) |
-| — | **GENEL TOPLAM (58 KİŞİ)** | — | **27 ☕ / 14 ❌ / 17 ⏳** | **14.700 ₺** | **4.200 ₺** | **18.900 ₺** | — | — | — |
+| — | **GENEL TOPLAM (58 KİŞİ)** | — | **30 ☕ / 17 ❌ / 11 ⏳** | **17.200 ₺** | **4.800 ₺** | **22.000 ₺** | — | — | — |
 
 ---
 
@@ -188,4 +194,4 @@
 * **Canlı Web Adresi:** https://mujdattelli.github.io/cay-katilim/ *(Yönetim Şifresi: `2026`)*
 * **GitHub Deposu:** https://github.com/mujdattelli/cay-katilim
 * **Tam JSON Yedeği:** `canonical_backup_2026_11_03.json`
-* **Kilitli Veri Sürümü:** `2026.11.20_LOCKED_v22`
+* **Kilitli Veri Sürümü:** `2026.12.14_LOCKED_v23`

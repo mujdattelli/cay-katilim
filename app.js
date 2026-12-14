@@ -12,16 +12,16 @@ const DEFAULT_TEACHERS = [
   { id: 12, name: "DERYA YILDIZ", branch: "Fizik", status: "katiliyor", t1: true, t2: true, t3: false, t4: false, t5: false, ek1: 200, note: "800 TL ödendi (300 TL Banka + 500 TL Elden | 1. Dönem 900 TL için +100 TL kalan)" },
   { id: 13, name: "DEVRİM YILDIZ", branch: "Felsefe", status: "katiliyor", t1: true, t2: true, t3: false, t4: false, t5: false, ek1: 200, note: "800 TL ödendi (300 TL Banka + 500 TL Elden | 1. Dönem 900 TL için +100 TL kalan)" },
   { id: 14, name: "DİĞDEM ACAR", branch: "Biyoloji", status: "katilmiyor", t1: false, t2: false, t3: false, t4: false, t5: false, note: "Formdan bildirildi: Katılmıyor (15.09.2026)" },
-  { id: 15, name: "DURMUŞ KIZILKAYA", branch: "Bilişim Teknolojileri", status: "bekliyor", t1: false, t2: false, t3: false, t4: false, t5: false, note: "" },
-  { id: 16, name: "EBRU ELMAS", branch: "İngilizce", status: "bekliyor", t1: false, t2: false, t3: false, t4: false, t5: false, note: "Haldun Hoca'ya verecek" },
+  { id: 15, name: "DURMUŞ KIZILKAYA", branch: "Bilişim Teknolojileri", status: "katiliyor", t1: false, t2: false, t3: false, t4: false, t5: false, note: "Formdan katıldı" },
+  { id: 16, name: "EBRU ELMAS", branch: "İngilizce", status: "katilmiyor", t1: false, t2: false, t3: false, t4: false, t5: false, note: "Haldun Hoca'ya verecek" },
   { id: 17, name: "EBRU KÜÇÜKALİ TURGUT", branch: "Türk Dili ve Edebiyatı", status: "katiliyor", t1: true, t2: true, t3: false, t4: false, t5: false, note: "600 TL ödendi (1. Dönem 900 TL için +300 TL kalan)" },
   { id: 18, name: "EDİP TAŞDEMİR", branch: "Beden Eğitimi", status: "bekliyor", t1: false, t2: false, t3: false, t4: false, t5: false, note: "" },
-  { id: 19, name: "ERDİNÇ SİTRAVA", branch: "Türk Dili ve Edebiyatı", status: "katiliyor", t1: true, t2: false, t3: false, t4: false, t5: false, note: "300 TL ödendi (1. Dönem 900 TL için +600 TL kalan)" },
+  { id: 19, name: "ERDİNÇ SİTRAVA", branch: "Türk Dili ve Edebiyatı", status: "katiliyor", t1: true, t2: true, t3: true, t4: false, t5: false, note: "900 TL ödendi (1. Dönem Tam - Banka)" },
   { id: 20, name: "FATMA NUR SIVAR", branch: "Rehberlik", status: "katilmiyor", t1: false, t2: false, t3: false, t4: false, t5: false, note: "Formdan bildirildi: Katılmıyor (15.09.2026)" },
   { id: 21, name: "FEYZULLAH KÖKER", branch: "Grafik ve Fotoğraf / Grafik", status: "katilmiyor", t1: false, t2: false, t3: false, t4: false, t5: false, note: "Formdan bildirildi: Katılmıyor" },
   { id: 22, name: "GÖKÇE ŞEN", branch: "Özel Eğitim", status: "katiliyor", t1: true, t2: false, t3: false, t4: false, t5: false, note: "300 TL ödendi (1. Dönem 900 TL için +600 TL kalan)" },
   { id: 23, name: "GÖKHAN GÜREL", branch: "Bilişim Teknolojileri", status: "katilmiyor", t1: false, t2: false, t3: false, t4: false, t5: false, note: "Formdan bildirildi: Katılmıyor (15.09.2026)" },
-  { id: 24, name: "HALDUN YILDIZ", branch: "Tarih", status: "bekliyor", t1: false, t2: false, t3: false, t4: false, t5: false, note: "Dışarı tüp alıyor" },
+  { id: 24, name: "HALDUN YILDIZ", branch: "Tarih", status: "katiliyor", t1: false, t2: false, t3: false, t4: false, t5: false, note: "Dışarı tüp alıyor" },
   { id: 26, name: "HATİCE AĞAN", branch: "Kimya / Kimya Teknolojisi", status: "bekliyor", t1: false, t2: false, t3: false, t4: false, t5: false, note: "" },
   { id: 27, name: "ZEYNEP AYNAS", branch: "TARİH", status: "katiliyor", t1: true, t2: true, t3: true, t4: true, t5: false, note: "1.200 TL ödendi (Banka: 29-09-2026 Havale - Zeynep Mila Aynas)" },
   { id: 28, name: "İBRAHİM CALAYIR", branch: "Bilişim Teknolojileri", status: "bekliyor", t1: false, t2: false, t3: false, t4: false, t5: false, note: "" },
@@ -37,26 +37,26 @@ const DEFAULT_TEACHERS = [
   { id: 38, name: "MURAT KANTARCI", branch: "Bilişim Teknolojileri", status: "katiliyor", t1: true, t2: true, t3: false, t4: false, t5: false, note: "600 TL ödendi (1. Dönem 900 TL için +300 TL kalan)" },
   { id: 39, name: "MÜJDAT TELLİ", branch: "Bilişim Teknolojileri", status: "katiliyor", t1: true, t2: true, t3: true, t4: false, t5: false, note: "Çay Ocağı Sorumlusu | 900 TL ödendi (1. Dönem Tam - Elden)" },
   { id: 40, name: "MÜNEVVER ÜNAL ÖTÜKEN", branch: "Coğrafya", status: "bekliyor", t1: false, t2: false, t3: false, t4: false, t5: false, note: "" },
-  { id: 41, name: "NAGİHAN KOÇ ÇAVUR", branch: "Coğrafya", status: "katiliyor", t1: false, t2: false, t3: false, t4: false, t5: false, ek1: 200, note: "200 TL ödendi (Elden | 1. Dönem 900 TL için +700 TL kalan)" },
+  { id: 41, name: "NAGİHAN KOÇ ÇAVUR", branch: "Coğrafya", status: "katiliyor", t1: false, t2: false, t3: true, t4: false, t5: false, ek1: 200, note: "500 TL ödendi (300 TL Banka + 200 TL Elden | 1. Dönem 900 TL için +400 TL kalan)" },
   { id: 42, name: "NURHAN CAN", branch: "Türk Dili ve Edebiyatı", status: "katilmiyor", t1: false, t2: false, t3: false, t4: false, t5: false, note: "Formdan bildirildi: Katılmıyor (08.09.2026)" },
   { id: 43, name: "RABİA SULTAN ÇELİK", branch: "Matematik", status: "katiliyor", t1: true, t2: true, t3: true, t4: false, t5: false, note: "900 TL ödendi (1. Dönem Tam - 300 TL 08-09 + 600 TL 03-11)" },
   { id: 44, name: "SERAP KAR ATASEVEN", branch: "Türk Dili ve Edebiyatı", status: "katiliyor", t1: true, t2: true, t3: false, t4: false, t5: false, note: "600 TL ödendi (1. Dönem 900 TL için +300 TL kalan)" },
   { id: 45, name: "SERDAR ÇIRPAN", branch: "Bilişim Teknolojileri", status: "katilmiyor", t1: false, t2: false, t3: false, t4: false, t5: false, note: "Odada çay yapıyorum hocam, sizleri de beklerim :)" },
   { id: 46, name: "SERHAT ARSLAN", branch: "Bilişim Teknolojileri", status: "katiliyor", t1: true, t2: true, t3: true, t4: false, t5: false, ek2: 100, note: "1.000 TL ödendi (Elden | 1. Dönem 900 TL tam + 2. Dönem 100 TL)" },
   { id: 47, name: "SEVİLAY ARSLAN", branch: "Rehberlik", status: "bekliyor", t1: false, t2: false, t3: false, t4: false, t5: false, note: "" },
-  { id: 48, name: "SEVİLAY DEVECİ", branch: "Elektrik-Elektronik Teknolojisi / Elektronik", status: "bekliyor", t1: false, t2: false, t3: false, t4: false, t5: false, note: "" },
+  { id: 48, name: "SEVİLAY DEVECİ", branch: "Elektrik-Elektronik Teknolojisi / Elektronik", status: "katilmiyor", t1: false, t2: false, t3: false, t4: false, t5: false, note: "Formdan bildirildi: Katılmıyor" },
   { id: 49, name: "SİNAN RENÇBEROĞLU", branch: "Bilişim Teknolojileri", status: "katiliyor", t1: true, t2: true, t3: false, t4: false, t5: false, note: "600 TL ödendi (1. Dönem 900 TL için +300 TL kalan)" },
   { id: 50, name: "SİNAN CAN YÜCEL", branch: "İngilizce", status: "katiliyor", t1: true, t2: true, t3: true, t4: true, t5: true, note: "1.800 TL ödendi (Tüm Yıl Tam - 1.200 TL 10-09 + 600 TL 03-11 fark)" },
-  { id: 51, name: "SONER TAŞ", branch: "Elektrik-Elektronik Teknolojisi / Elektronik", status: "bekliyor", t1: false, t2: false, t3: false, t4: false, t5: false, note: "" },
-  { id: 52, name: "ŞAHİN KARAKAŞ", branch: "Bilişim Teknolojileri", status: "katiliyor", t1: false, t2: false, t3: false, t4: false, t5: false, note: "Onaylandı: Katılıyor" },
-  { id: 53, name: "ŞAHİN ORHAN", branch: "Bilişim Teknolojileri", status: "bekliyor", t1: false, t2: false, t3: false, t4: false, t5: false, note: "" },
+  { id: 51, name: "SONER TAŞ", branch: "Elektrik-Elektronik Teknolojisi / Elektronik", status: "katilmiyor", t1: false, t2: false, t3: false, t4: false, t5: false, note: "Formdan bildirildi: Katılmıyor" },
+  { id: 52, name: "ŞAHİN KARAKAŞ", branch: "Bilişim Teknolojileri", status: "katiliyor", t1: true, t2: true, t3: true, t4: false, t5: false, ek2: 100, note: "1.000 TL ödendi (Banka | 1. Dönem 900 TL tam + 2. Dönem 100 TL)" },
+  { id: 53, name: "ŞAHİN ORHAN", branch: "Bilişim Teknolojileri", status: "katiliyor", t1: false, t2: false, t3: false, t4: false, t5: false, note: "Formdan katıldı" },
   { id: 54, name: "UĞUR YUSUF SEZER", branch: "Matematik", status: "katilmiyor", t1: false, t2: false, t3: false, t4: false, t5: false, note: "Çay tüketmiyorum. Teşekkürler." },
-  { id: 55, name: "ZEHRA GENÇ", branch: "Matematik", status: "katiliyor", t1: true, t2: true, t3: true, t4: false, t5: false, note: "900 TL ödendi (1. Dönem Tam - 600 TL Banka + 300 TL Elden)" },
+  { id: 55, name: "ZEHRA GENÇ", branch: "Matematik", status: "katiliyor", t1: true, t2: true, t3: true, t4: true, t5: false, note: "1.200 TL ödendi (600 TL Banka + 600 TL Elden | 1. Dönem 900 TL tam + 2. Dönem 300 TL)" },
   { id: 56, name: "ZEYNEP ÇIBIK", branch: "İngilizce", status: "bekliyor", t1: false, t2: false, t3: false, t4: false, t5: false, note: "" },
   { id: 57, name: "SEMA KANDEMİR", branch: "Grafik ve Fotoğraf", status: "katiliyor", t1: true, t2: true, t3: true, t4: false, t5: false, note: "900 TL ödendi (1. Dönem Tam - 300 TL 08-09 + 600 TL 03-11)" },
-  { id: 58, name: "ZEYNEP BOZDEMİR", branch: "Okul Aile Birliği", status: "katiliyor", t1: true, t2: true, t3: false, t4: false, t5: false, note: "600 TL ödendi (1. Dönem 900 TL için +300 TL kalan)" },
-  { id: 59, name: "DEMET TÜRKMEN", branch: "Okul Aile Birliği", status: "katiliyor", t1: true, t2: true, t3: false, t4: false, t5: false, note: "600 TL Zeynep Bozdemir tarafından ödendi (1. Dönem için +300 TL kalan)" },
-  { id: 60, name: "ELİF CANSU KESKİN", branch: "Kimya / Kimya Teknolojisi", status: "katiliyor", t1: true, t2: true, t3: false, t4: false, t5: false, note: "600 TL ödendi (1. Dönem 900 TL için +300 TL kalan)" },
+  { id: 58, name: "ZEYNEP BOZDEMİR", branch: "Okul Aile Birliği", status: "katiliyor", t1: true, t2: true, t3: true, t4: false, t5: false, note: "900 TL ödendi (1. Dönem Tam - Banka)" },
+  { id: 59, name: "DEMET TÜRKMEN", branch: "Okul Aile Birliği", status: "katiliyor", t1: true, t2: true, t3: true, t4: false, t5: false, note: "900 TL ödendi (1. Dönem Tam - Banka)" },
+  { id: 60, name: "ELİF CANSU KESKİN", branch: "Kimya / Kimya Teknolojisi", status: "katiliyor", t1: true, t2: true, t3: true, t4: false, t5: false, note: "900 TL ödendi (1. Dönem Tam - 600 TL Banka + 300 TL Elden)" },
   { id: 61, name: "ŞULE ERGUVAN", branch: "Öğretmen", status: "katiliyor", t1: true, t2: true, t3: true, t4: true, t5: false, note: "1.200 TL ödendi (Banka: 17-09-2026 - 1. Dönem 900 TL + 2. Dönem 300 TL)" }
 ];
 
@@ -186,10 +186,66 @@ const DEFAULT_EXPENSES = [
       diger: "A101 (6 Çay)"
     },
     receiptImg: null
+  },
+  {
+    id: 1793337879825,
+    date: "2026-10-30",
+    desc: "Şok",
+    amount: 2520,
+    items: {
+      cay: "7",
+      seker: "",
+      deterjan: "",
+      bardak: "",
+      diger: ""
+    },
+    receiptImg: null
+  },
+  {
+    id: 1793365758872,
+    date: "2026-10-30",
+    desc: "Şok",
+    amount: 450,
+    items: {
+      cay: "",
+      seker: "8",
+      deterjan: "",
+      bardak: "",
+      diger: ""
+    },
+    receiptImg: null
+  },
+  {
+    id: 1795167222167,
+    date: "2026-11-20",
+    desc: "şok",
+    amount: 360,
+    items: {
+      cay: "",
+      seker: "6",
+      deterjan: "",
+      bardak: "",
+      diger: ""
+    },
+    receiptImg: null
+  },
+  {
+    id: 1797228819320,
+    date: "2026-12-14",
+    desc: "Migros",
+    amount: 300,
+    items: {
+      cay: "",
+      seker: "5",
+      deterjan: "",
+      bardak: "",
+      diger: ""
+    },
+    receiptImg: null
   }
 ];
 
-const CANONICAL_DATA_VERSION = "2026.11.20_LOCKED_v22";
+const CANONICAL_DATA_VERSION = "2026.12.14_LOCKED_v23";
 const CLOUD_TEACHERS_DB_URL = "https://api.restful-api.dev/objects/ff808181a09d98f701a1a1a788f720ac";
 const CLOUD_TEACHERS_MIRROR_DB_URL = "https://api.restful-api.dev/objects/ff808181a09d98f701a1a1ccd956216c";
 const CLOUD_EXPENSES_DB_URL = "https://api.restful-api.dev/objects/ff808181a09d98f701a1a1a92f2d20d0";
@@ -627,21 +683,23 @@ const OFFICIAL_BANK_PAYMENTS = {
   12: 300,  // Derya Yıldız (15.09)
   13: 300,  // Devrim Yıldız (15.09)
   17: 600,  // Ebru Küçükali Turgut (15.09)
-  19: 300,  // Erdinç Sitrava (08.09)
+  19: 900,  // Erdinç Sitrava (08.09: 300 + ek 600)
   22: 300,  // Gökçe Şen (15.09)
   27: 1200, // Zeynep Aynas (29.09)
   31: 600,  // Meral Hızal (09.09)
   33: 300,  // Meryem Demirtaş (22.09)
   35: 1200, // Muhammet Şeker (09.09)
   38: 600,  // Murat Kantarcı (15.09)
+  41: 300,  // Nagihan Koç Çavur (300 Banka + 200 Elden)
   43: 900,  // Rabia Sultan Çelik (08.09: 300 + 03.11: 600)
   44: 600,  // Serap Kar Ataseven (08.09)
   49: 600,  // Sinan Rençberoğlu (15.09)
   50: 1800, // Sinan Can Yücel (10.09: 1200 + 03.11: 600)
+  52: 1000, // Şahin Karakaş (1.000 TL)
   55: 600,  // Zehra Genç (08.09: 300 + 15.09: 300 banka; üstü elden)
   57: 900,  // Sema Kandemir (08.09: 300 + 03.11: 600)
-  58: 600,  // Zeynep Bozdemir (10.09)
-  59: 600,  // Demet Türkmen (15.09)
+  58: 900,  // Zeynep Bozdemir (10.09: 600 + ek 300)
+  59: 900,  // Demet Türkmen (15.09: 600 + ek 300)
   60: 600,  // Elif Cansu Keskin (15.09)
   61: 1200  // Şule Erguvan (17.09)
 };
@@ -853,7 +911,8 @@ function loadState() {
         if (typeof lt.customDonem1 === 'number') base.customDonem1 = lt.customDonem1;
         if (typeof lt.customDonem2 === 'number') base.customDonem2 = lt.customDonem2;
         if (typeof lt.customBankPaid === 'number' && !isNaN(lt.customBankPaid)) {
-          base.customBankPaid = lt.customBankPaid;
+          const officialB = OFFICIAL_BANK_PAYMENTS[base.id] || 0;
+          base.customBankPaid = isCurrentLockedVersion ? lt.customBankPaid : Math.max(lt.customBankPaid, officialB);
         }
 
         // Özel notları koru
@@ -882,7 +941,7 @@ function loadState() {
     teachers: finalTeachers,
     expenses: finalExpenses,
     deletedDefaultExpenseIds: Array.from(deletedDefaultSet),
-    devredenBakiye: (loadedState && loadedState.devredenBakiye !== undefined) ? loadedState.devredenBakiye : 0,
+    devredenBakiye: (loadedState && loadedState.devredenBakiye !== undefined && loadedState.devredenBakiye > 0) ? loadedState.devredenBakiye : 680,
     filterStatus: (loadedState && loadedState.filterStatus) || 'all',
     searchQuery: (loadedState && loadedState.searchQuery) || ''
   };

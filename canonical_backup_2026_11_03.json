@@ -1,9 +1,9 @@
 {
   "app": "cay_katilim_takip",
-  "version": "2026.11.20_LOCKED_v22",
-  "exportDate": "2026-11-20T09:17:24.819Z",
+  "version": "2026.12.14_LOCKED_v23",
+  "exportDate": "2026-12-14T06:21:38.474Z",
   "state": {
-    "version": "2026.11.20_LOCKED_v22",
+    "version": "2026.12.14_LOCKED_v23",
     "teachers": [
       {
         "id": 1,
@@ -155,19 +155,19 @@
         "id": 15,
         "name": "DURMUŞ KIZILKAYA",
         "branch": "Bilişim Teknolojileri",
-        "status": "bekliyor",
+        "status": "katiliyor",
         "t1": false,
         "t2": false,
         "t3": false,
         "t4": false,
         "t5": false,
-        "note": ""
+        "note": "Formdan katıldı"
       },
       {
         "id": 16,
         "name": "EBRU ELMAS",
         "branch": "İngilizce",
-        "status": "bekliyor",
+        "status": "katilmiyor",
         "t1": false,
         "t2": false,
         "t3": false,
@@ -205,11 +205,11 @@
         "branch": "Türk Dili ve Edebiyatı",
         "status": "katiliyor",
         "t1": true,
-        "t2": false,
-        "t3": false,
+        "t2": true,
+        "t3": true,
         "t4": false,
         "t5": false,
-        "note": "300 TL ödendi (1. Dönem 900 TL için +600 TL kalan)"
+        "note": "900 TL ödendi (1. Dönem Tam - Banka)"
       },
       {
         "id": 20,
@@ -263,7 +263,7 @@
         "id": 24,
         "name": "HALDUN YILDIZ",
         "branch": "Tarih",
-        "status": "bekliyor",
+        "status": "katiliyor",
         "t1": false,
         "t2": false,
         "t3": false,
@@ -459,11 +459,11 @@
         "status": "katiliyor",
         "t1": false,
         "t2": false,
-        "t3": false,
+        "t3": true,
         "t4": false,
         "t5": false,
         "ek1": 200,
-        "note": "200 TL ödendi (Elden | 1. Dönem 900 TL için +700 TL kalan)"
+        "note": "500 TL ödendi (300 TL Banka + 200 TL Elden | 1. Dönem 900 TL için +400 TL kalan)"
       },
       {
         "id": 42,
@@ -542,13 +542,13 @@
         "id": 48,
         "name": "SEVİLAY DEVECİ",
         "branch": "Elektrik-Elektronik Teknolojisi / Elektronik",
-        "status": "bekliyor",
+        "status": "katilmiyor",
         "t1": false,
         "t2": false,
         "t3": false,
         "t4": false,
         "t5": false,
-        "note": ""
+        "note": "Formdan bildirildi: Katılmıyor"
       },
       {
         "id": 49,
@@ -578,17 +578,30 @@
         "id": 51,
         "name": "SONER TAŞ",
         "branch": "Elektrik-Elektronik Teknolojisi / Elektronik",
-        "status": "bekliyor",
+        "status": "katilmiyor",
         "t1": false,
         "t2": false,
         "t3": false,
         "t4": false,
         "t5": false,
-        "note": ""
+        "note": "Formdan bildirildi: Katılmıyor"
       },
       {
         "id": 52,
         "name": "ŞAHİN KARAKAŞ",
+        "branch": "Bilişim Teknolojileri",
+        "status": "katiliyor",
+        "t1": true,
+        "t2": true,
+        "t3": true,
+        "t4": false,
+        "t5": false,
+        "ek2": 100,
+        "note": "1.000 TL ödendi (Banka | 1. Dönem 900 TL tam + 2. Dönem 100 TL)"
+      },
+      {
+        "id": 53,
+        "name": "ŞAHİN ORHAN",
         "branch": "Bilişim Teknolojileri",
         "status": "katiliyor",
         "t1": false,
@@ -596,19 +609,7 @@
         "t3": false,
         "t4": false,
         "t5": false,
-        "note": "Onaylandı: Katılıyor"
-      },
-      {
-        "id": 53,
-        "name": "ŞAHİN ORHAN",
-        "branch": "Bilişim Teknolojileri",
-        "status": "bekliyor",
-        "t1": false,
-        "t2": false,
-        "t3": false,
-        "t4": false,
-        "t5": false,
-        "note": ""
+        "note": "Formdan katıldı"
       },
       {
         "id": 54,
@@ -630,9 +631,9 @@
         "t1": true,
         "t2": true,
         "t3": true,
-        "t4": false,
+        "t4": true,
         "t5": false,
-        "note": "900 TL ödendi (1. Dönem Tam - 600 TL Banka + 300 TL Elden)"
+        "note": "1.200 TL ödendi (600 TL Banka + 600 TL Elden | 1. Dönem 900 TL tam + 2. Dönem 300 TL)"
       },
       {
         "id": 56,
@@ -665,10 +666,10 @@
         "status": "katiliyor",
         "t1": true,
         "t2": true,
-        "t3": false,
+        "t3": true,
         "t4": false,
         "t5": false,
-        "note": "600 TL ödendi (1. Dönem 900 TL için +300 TL kalan)"
+        "note": "900 TL ödendi (1. Dönem Tam - Banka)"
       },
       {
         "id": 59,
@@ -677,10 +678,10 @@
         "status": "katiliyor",
         "t1": true,
         "t2": true,
-        "t3": false,
+        "t3": true,
         "t4": false,
         "t5": false,
-        "note": "600 TL Zeynep Bozdemir tarafından ödendi (1. Dönem için +300 TL kalan)"
+        "note": "900 TL ödendi (1. Dönem Tam - Banka)"
       },
       {
         "id": 60,
@@ -689,10 +690,10 @@
         "status": "katiliyor",
         "t1": true,
         "t2": true,
-        "t3": false,
+        "t3": true,
         "t4": false,
         "t5": false,
-        "note": "600 TL ödendi (1. Dönem 900 TL için +300 TL kalan)"
+        "note": "900 TL ödendi (1. Dönem Tam - 600 TL Banka + 300 TL Elden)"
       },
       {
         "id": 61,
@@ -833,8 +834,64 @@
           "diger": "A101 (6 Çay)"
         },
         "receiptImg": null
+      },
+      {
+        "id": 1793337879825,
+        "date": "2026-10-30",
+        "desc": "Şok",
+        "amount": 2520,
+        "items": {
+          "cay": "7",
+          "seker": "",
+          "deterjan": "",
+          "bardak": "",
+          "diger": ""
+        },
+        "receiptImg": null
+      },
+      {
+        "id": 1793365758872,
+        "date": "2026-10-30",
+        "desc": "Şok",
+        "amount": 450,
+        "items": {
+          "cay": "",
+          "seker": "8",
+          "deterjan": "",
+          "bardak": "",
+          "diger": ""
+        },
+        "receiptImg": null
+      },
+      {
+        "id": 1795167222167,
+        "date": "2026-11-20",
+        "desc": "şok",
+        "amount": 360,
+        "items": {
+          "cay": "",
+          "seker": "6",
+          "deterjan": "",
+          "bardak": "",
+          "diger": ""
+        },
+        "receiptImg": null
+      },
+      {
+        "id": 1797228819320,
+        "date": "2026-12-14",
+        "desc": "Migros",
+        "amount": 300,
+        "items": {
+          "cay": "",
+          "seker": "5",
+          "deterjan": "",
+          "bardak": "",
+          "diger": ""
+        },
+        "receiptImg": null
       }
     ],
-    "devredenBakiye": 0
+    "devredenBakiye": 680
   }
 }
