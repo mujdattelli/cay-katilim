@@ -242,10 +242,38 @@ const DEFAULT_EXPENSES = [
       diger: ""
     },
     receiptImg: null
+  },
+  {
+    id: 14,
+    date: "2026-12-15",
+    desc: "ŞOK Market Alımı (Fiş: 0074)",
+    amount: 2099,
+    items: {
+      cay: "4 Çay",
+      seker: "10 Şeker",
+      deterjan: "",
+      bardak: "",
+      diger: "3 Poşet (3 ₺)"
+    },
+    receiptImg: "receipts/fis_2026_12_15_0074.jpg"
+  },
+  {
+    id: 15,
+    date: "2026-12-15",
+    desc: "ŞOK Market Alımı (Fiş: 0075)",
+    amount: 135.9,
+    items: {
+      cay: "",
+      seker: "",
+      deterjan: "",
+      bardak: "12 Bardak",
+      diger: "2x6 Sahil Çay Bardağı"
+    },
+    receiptImg: "receipts/fis_2026_12_15_0075.jpg"
   }
 ];
 
-const CANONICAL_DATA_VERSION = "2026.12.14_LOCKED_v23";
+const CANONICAL_DATA_VERSION = "2026.12.15_LOCKED_v24";
 const CLOUD_TEACHERS_DB_URL = "https://api.restful-api.dev/objects/ff808181a09d98f701a1a1a788f720ac";
 const CLOUD_TEACHERS_MIRROR_DB_URL = "https://api.restful-api.dev/objects/ff808181a09d98f701a1a1ccd956216c";
 const CLOUD_EXPENSES_DB_URL = "https://api.restful-api.dev/objects/ff808181a09d98f701a1a1a92f2d20d0";

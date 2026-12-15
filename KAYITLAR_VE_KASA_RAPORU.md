@@ -1,7 +1,7 @@
 # ☕ 2026-2027 Eğitim-Öğretim Yılı Çay Ocağı Tam Kayıt ve Kasa Raporu
 
 > [!IMPORTANT]
-> **Son Güncelleme ve Kilitleme Tarihi:** `14.12.2026` (`2026.12.14_LOCKED_v23`)  
+> **Son Güncelleme ve Kilitleme Tarihi:** `15.12.2026` (`2026.12.15_LOCKED_v24`)  
 > **Sorumlu:** Müjdat TELLİ (`TR830001200986200001021145` — Halkbank *Okul Çay P*)  
 > **Ücret Tarifesi:** Yıllık **1.800 ₺** (*1. Dönem: 900 ₺* + *2. Dönem: 900 ₺*)
 
@@ -14,8 +14,8 @@
 | **🏦 Bankadan Gelen (EFT / Havale)** | 24 Kişi | **17.200 ₺** |
 | **💵 Elden Alınan (Nakit)** | 8 Kişi *(Serhat Arslan 1.000 ₺ + Müjdat Telli 900 ₺ + Miray Tekay 800 ₺ + Zehra Genç 600 ₺ + Derya Yıldız 500 ₺ + Devrim Yıldız 500 ₺ + Elif Cansu Keskin 300 ₺ + Nagihan Koç Çavur 200 ₺)* | **4.800 ₺** |
 | **📊 Toplam Toplanan Gelir** | **27 Ödeme Yapan Kişi** | **22.000 ₺** |
-| **🧾 Toplam Harcama / Fatura Gideri** | **13 Kayıt** *(44 Çay, 24 Şeker, 12 Bardak)* | **15.800,37 ₺** |
-| **✅ NET KASA BAKİYESİ** | *Gelir (22.000 ₺) − Gider (15.800,37 ₺)* | **6.199,63 ₺** |
+| **🧾 Toplam Harcama / Fatura Gideri** | **15 Kayıt** *(48 Çay, 34 Şeker, 24 Bardak)* | **18.035,27 ₺** |
+| **✅ NET KASA BAKİYESİ** | *Gelir (22.000 ₺) − Gider (18.035,27 ₺)* | **3.964,73 ₺** |
 | **🔄 Devreden Bakiye** | Geçen dönemden devir | **680 ₺** |
 | **☕ Katılıyor** | **30 Kişi** | 27 ödeme yapan + 3 henüz ödeme görünmeyen *(Durmuş Kızılkaya, Haldun Yıldız, Şahin Orhan)* |
 | **❌ Katılmıyor** | **17 Kişi** | Tamamı form/mesaj ile doğrulandı |
@@ -102,7 +102,7 @@
 
 ---
 
-## 4. 🧾 Harcama ve Fatura Kayıtları (Toplam Gider: 15.800,37 ₺)
+## 4. 🧾 Harcama ve Fatura Kayıtları (Toplam Gider: 18.035,27 ₺)
 
 | # | Tarih | Açıklama | Çay | Şeker | Bardak | Tutar |
 |---|---|---|---|---|---|---|
@@ -119,7 +119,9 @@
 | 11 | `30.10.2026` | Şok | — | 8 Şeker | — | **450 ₺** |
 | 12 | `20.11.2026` | Şok | — | 6 Şeker | — | **360 ₺** |
 | 13 | `14.12.2026` | Migros | — | 5 Şeker | — | **300 ₺** |
-| **TOPLAM** | — | **13 Fatura / Alım Kaydı** | **44 Paket** | **24 Paket** | **12 Adet** | **15.800,37 ₺** |
+| 14 | `15.12.2026` | ŞOK Market Alımı *(Fiş: 0074 — 4 Çay, 10 Şeker, 3 Poşet)* | 4 Çay | 10 Şeker | — | **2.099 ₺** |
+| 15 | `15.12.2026` | ŞOK Market Alımı *(Fiş: 0075 — 2x6 Sahil Çay Bardağı)* | — | — | 12 Bardak | **135,90 ₺** |
+| **TOPLAM** | — | **15 Fatura / Alım Kaydı** | **48 Paket** | **34 Paket** | **24 Adet** | **18.035,27 ₺** |
 
 ---
 
@@ -194,4 +196,4 @@
 * **Canlı Web Adresi:** https://mujdattelli.github.io/cay-katilim/ *(Yönetim Şifresi: `2026`)*
 * **GitHub Deposu:** https://github.com/mujdattelli/cay-katilim
 * **Tam JSON Yedeği:** `canonical_backup_2026_11_03.json`
-* **Kilitli Veri Sürümü:** `2026.12.14_LOCKED_v23`
+* **Kilitli Veri Sürümü:** `2026.12.15_LOCKED_v24`
